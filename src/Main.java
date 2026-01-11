@@ -7,5 +7,10 @@ public class Main {
         for(int i = 0; i <= 6; i++) {
             System.out.println( a + i);
         }
+
+    }
+
+    public static int suma(int a, int b) {
+        return a + b;
     }
 }
