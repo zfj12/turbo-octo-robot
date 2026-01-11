@@ -1,5 +1,11 @@
 public class Main {
     public static void main (String[] Args) {
         System.out.println("Hola Mundo");
+
+        int a = 1;
+
+        for(int i = 0; i <= 6; i++) {
+            System.out.println( a + i);
+        }
     }
 }
